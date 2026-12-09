@@ -61,4 +61,6 @@ Live pricing is always maintained at [presentsync.net/pricing.html](https://pres
 - **iOS / iPadOS**: App Store — search **PresentSync** (links on [presentsync.net/download.html](https://presentsync.net/download.html))
 - **Android**: Google Play — search **PresentSync**
 - **Windows (Microsoft Store)**: Store ID `9NFQZ6SKJDDF` (free companion app)
-- **Windows (Direct Installer / Portable) & macOS (Universal DMG)**: [presentsync.net/download.html](https://presentsync.net/download.html)
+- **Windows (Scoop)**: [Patdolitse/scoop-bucket](https://github.com/Patdolitse/scoop-bucket) (`scoop bucket add presentsync https://github.com/Patdolitse/scoop-bucket && scoop install presentsync/presentsync`)
+- **macOS (Homebrew)**: [Patdolitse/homebrew-tap](https://github.com/Patdolitse/homebrew-tap) (`brew install --cask patdolitse/tap/presentsync`)
+- **Windows (Direct Installer) & macOS (Universal DMG)**: [presentsync.net/download.html](https://presentsync.net/download.html)
